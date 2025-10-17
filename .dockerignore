@@ -1,0 +1,32 @@
+Git files
+
+.git
+.gitignore
+
+Docker files
+
+Dockerfile
+
+Environment files (NEVER include these in an image)
+
+.env
+*.env
+
+Python virtual environment
+
+.venv
+venv
+env/
+
+Python cache
+
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+IDE and OS files
+
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+python-multipart
+Pillow
+qdrant-client
+imgbeddings==0.1.0
+opencv-python-headless
+huggingface-hub==0.19.4
+python-dotenv
